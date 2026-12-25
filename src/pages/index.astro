@@ -1,50 +1,103 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#252525" />
+    <title>App temporarily unavailable | 1.2.1 Fitness</title>
+    <meta name="description" content="The 1.2.1 Fitness app is temporarily unavailable." />
+  </head>
+  <body>
+    <main>
+      <section aria-labelledby="maintenance-title">
+        <p class="wordmark"><span>1.2.1</span> FITNESS</p>
+        <div class="accent" aria-hidden="true"></div>
+        <h1 id="maintenance-title">Temporarily<br class="desktop-break" /> unavailable.</h1>
+        <p class="message">The 1.2.1 Fitness app is currently offline for maintenance. Thank you for your patience.</p>
+        <p class="support">If you need assistance, please contact the studio directly.</p>
+        <a href="https://121fitness.info/">Visit the 1.2.1 Fitness website <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <style>
+      :global(*) { box-sizing: border-box; }
+      :global(html) {
+        background: #f3f4f1;
+        color: #252525;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+      }
+      :global(body) { margin: 0; }
+      main {
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 2rem 1.25rem;
+      }
+      section {
+        width: 100%;
+        max-width: 40rem;
+        background: #fff;
+        border: 1px solid #dedfdb;
+        border-radius: 1.25rem;
+        padding: clamp(2rem, 7vw, 4.5rem);
+        box-shadow: 0 18px 60px rgb(37 37 37 / 6%);
+      }
+      .wordmark {
+        margin: 0 0 2.75rem;
+        font-size: 1rem;
+        letter-spacing: .16em;
+        font-weight: 700;
+      }
+      .wordmark span { color: #237b72; }
+      .accent {
+        width: 3rem;
+        height: .25rem;
+        margin-bottom: 1.4rem;
+        background: #36b3a8;
+        border-radius: 1rem;
+      }
+      h1 {
+        margin: 0 0 1.25rem;
+        font-size: clamp(2.35rem, 7vw, 3.75rem);
+        font-weight: 700;
+        line-height: 1.05;
+        letter-spacing: -.055em;
+      }
+      .message {
+        margin: 0 0 1.25rem;
+        color: #424643;
+        font-size: 1.125rem;
+        line-height: 1.65;
+      }
+      .support {
+        margin: 0 0 2rem;
+        color: #5d605d;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      a {
+        display: inline-flex;
+        gap: .5rem;
+        align-items: center;
+        color: #fff;
+        background: #237b72;
+        border-radius: .45rem;
+        padding: .85rem 1.1rem;
+        font-size: .95rem;
+        font-weight: 600;
+        line-height: 1.45;
+        text-decoration: none;
+      }
+      a:hover { background: #1b625b; }
+      a:focus-visible { outline: 3px solid #252525; outline-offset: 4px; }
+      @media (max-width: 420px) {
+        .desktop-break { display: none; }
+        .wordmark { margin-bottom: 2rem; }
+      }
+    </style>
+  </body>
 </html>
